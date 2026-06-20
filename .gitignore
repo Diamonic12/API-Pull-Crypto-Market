@@ -1,0 +1,22 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+*.env
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data exports (if you save snapshots locally)
+*.csv
+*.sqlite
+*.db
