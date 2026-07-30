@@ -101,12 +101,6 @@ One finding surfaced by the percent-change analysis:
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
-
----
-
 ## 👤 Author
 
 **Sujan** — IBM Certified Professional Data Analyst
